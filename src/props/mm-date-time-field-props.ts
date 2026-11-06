@@ -11,6 +11,7 @@ export interface DefaultDateTimeFieldProps extends WebDefaultInputFieldPropsBase
     monthYearSelection?: CalendarMonthYearSelection
     position?: PopoverPosition
     dateInputType?: DateInputType
+    showTimePicker?: boolean;
 }
 
 export interface WebDateTimeFieldPropsBase extends DefaultDateTimeFieldProps{}

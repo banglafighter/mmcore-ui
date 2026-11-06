@@ -24,6 +24,7 @@ export interface DefaultCalendarProps extends MMDefaultProps {
     month?: Date
     defaultMonth?: Date
     onMonthChange?: (month: Date) => void
+    showTimePicker?: boolean
 }
 
 export interface WebCalendarPropsBase extends DefaultCalendarProps{}
