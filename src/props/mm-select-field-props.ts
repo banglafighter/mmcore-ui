@@ -17,8 +17,8 @@ export interface WebSelectFieldPropsBase extends WebDefaultInputFieldPropsBase {
     emptyOptionContent?: UINode
     createNewItem?: (searchText: string, setNewOptions: (newOptions: Record<string, MixType>[]) => void) => void
     createTagOptions?: (value: FieldValueType, setNewOptions: (newOptions: Record<string, MixType>[]) => void) => void
-    loadNewItem?: (searchText: string, updateLoader: (isLoading: boolean) => void, setNewOptions: (newOptions: Record<string, MixType>[]) => void) => void
-    loadUrlItem?: () => Promise<Record<string, MixType>[]>
+    loadNewItem?: (searchText: string, updateLoader: (isLoading: boolean) => void, setNewOptions: (newOptions: Record<string, MixType>[]) => void, defaultValue?: any) => void
+    loadUrlItem?: (defaultValue?: any) => Promise<Record<string, MixType>[]>
     searchKeys?: string[]
 }
 
