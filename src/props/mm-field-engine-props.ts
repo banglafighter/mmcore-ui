@@ -32,4 +32,5 @@ export interface WebFieldEngineProps {
     setSelectOptionCache: (name: string, value: Record<string, MixType>[]) => void
     getSelectOptionCache: (name: string) => Record<string, MixType>[]
     removeValue: (name: string) => void
+    resetValue: () => void
 }
