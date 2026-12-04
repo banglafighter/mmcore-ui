@@ -60,11 +60,20 @@ export interface DefaultTableEngineProps {
     getColumns: () => DefaultTableGeneratorColumnProps[]
 }
 
+export type WebTableSelectionValue = string | number
+export interface WebTableSelectionProps {
+    selectionField?: string
+    selectedItems?: WebTableSelectionValue[]
+    defaultSelectedItems?: WebTableSelectionValue[]
+    onSelectionChange?: (items: WebTableSelectionValue[]) => void
+    isRowSelectable?: (row: Record<string, any>) => boolean
+}
+
 export interface WebTableGeneratorColumnProps extends DefaultTableGeneratorColumnProps {
     columnClassName?: string
 }
 
-export interface  WebTableGeneratorPropsBase extends DefaultTableGeneratorProps {
+export interface  WebTableGeneratorPropsBase extends DefaultTableGeneratorProps, WebTableSelectionProps {
     engine: WebTableEngineProps
     onClickSort?: (sortDirection: SortDirection, columnName: string) => void;
     renderRow?: (row: Record<string, any>, dataList: Record<string, any>[], columns: WebTableGeneratorColumnProps[], index: number) => UINode
