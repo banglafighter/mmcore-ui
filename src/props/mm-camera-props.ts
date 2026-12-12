@@ -6,9 +6,22 @@ export interface WebCameraProps {
     className?: string
     preferredCamera?: string
     autoStart?: boolean
+    mirrorPreview?: boolean
     disabled?: boolean
+
+    showHeader?: boolean
+    showFooter?: boolean
+    showInstructions?: boolean
+    showPhotoInformation?: boolean
+
+    title?: string
+    subtitle?: string
+    cropSubtitle?: string
+    previewSubtitle?: string
+    confirmedSubtitle?: string
+    instructions?: string
+
     onCapture: (file: File) => void | Promise<void>
     onCancel?: () => void
     onError?: (error: Error) => void
-    mirrorPreview?: boolean
 }
